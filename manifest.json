@@ -1,0 +1,27 @@
+{
+  "name": "トーナメント｜トーナメント・リーグと進行表",
+  "short_name": "トーナメント",
+  "description": "大会：名前・形式（トーナメント／リーグ／予選リーグ→決勝トーナメント）・コートの数・1試合の時間・はじまりの時刻・休み。チーム：名前・シード（1・2…）。トーナメント：チーム数に合わせて不戦勝（1回戦なし）をシードの位置に入れ、くじ番号つき",
+  "id": "/tournament/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#2563eb",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
